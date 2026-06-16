@@ -1,0 +1,14 @@
+*.exe
+*.o
+*.out
+
+*.pcap
+*.pcapng
+
+__pycache__/
+venv/
+env/
+*.pyc
+
+Include/
+Lib/
